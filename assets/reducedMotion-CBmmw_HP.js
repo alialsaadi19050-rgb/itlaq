@@ -1,0 +1,1 @@
+import{Da as e,Gn as t,Io as n,Oa as r,Un as i}from"./index-BOyGs2bf.js";function a(a,o={}){if(!n(a))return null;if(!(o.touchRelease===!0||i()))return{duration:0,easing:`linear`};a!=null&&r();let s=a==null?e.curve:t(a,e.curve);return{duration:e.durationMs,easing:`cubic-bezier(${s.join(`, `)})`}}export{a as t};

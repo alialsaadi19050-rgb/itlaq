@@ -1,0 +1,1 @@
+import{Oo as e,Qr as t}from"./index-BOyGs2bf.js";var n=e();function r({content:e,children:r}){return n.jsx(t,{content:e,placement:`above`,focusTrigger:`always`,children:r})}export{r as default};

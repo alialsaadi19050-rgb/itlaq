@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Itlaq">
+  <rect width="512" height="512" fill="#FDFDFE"/>
+  <path d="M0 318H512M0 384H512" stroke="#DDE1E8" stroke-width="6"/>
+  <text x="262" y="300" text-anchor="middle" font-family="Scheherazade New, Arial, sans-serif" font-weight="700" font-size="250" fill="#2340B0">ع</text>
+  <path d="M262 96 C350 94 392 150 390 210 C388 280 330 322 254 320 C176 318 128 270 132 204 C136 140 186 98 286 104" fill="none" stroke="#C72E2E" stroke-width="16" stroke-linecap="round"/>
+</svg>

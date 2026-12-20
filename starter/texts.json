@@ -1,0 +1,1386 @@
+{
+ "version": 1,
+ "texts": [
+  {
+   "id": "x:story:morning-tea",
+   "genre": "story",
+   "title": "Morning tea",
+   "titleAr": "جاي الصبح",
+   "lines": [
+    {
+     "ar": "كل يوم الصبح أبوي يقعد بالحديقة ويشرب جاي",
+     "en": "Every morning my father sits in the garden and drinks tea."
+    },
+    {
+     "ar": "يحب الجاي ثقيل وبيه هيل",
+     "en": "He likes his tea strong, with cardamom."
+    },
+    {
+     "ar": "أمي تجيبله خبز حار وقيمر من الفرن",
+     "en": "My mother brings him hot bread and cream from the bakery."
+    },
+    {
+     "ar": "آني أقعد يمه وأحجيله عن الجامعة",
+     "en": "I sit next to him and tell him about university."
+    },
+    {
+     "ar": "هو يسمع ويضحك ويقول الله يوفقك",
+     "en": "He listens, laughs and says: God grant you success."
+    },
+    {
+     "ar": "هاي أحلى ساعة بالنهار",
+     "en": "This is the nicest hour of the day."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-rain",
+   "genre": "story",
+   "title": "The rain",
+   "titleAr": "المطر",
+   "lines": [
+    {
+     "ar": "البارحة بالليل نزل مطر قوي على بغداد",
+     "en": "Last night heavy rain fell on Baghdad."
+    },
+    {
+     "ar": "الشوارع صارت مثل النهر والسيارات وقفت",
+     "en": "The streets turned into a river and the cars stopped."
+    },
+    {
+     "ar": "أخوي الصغير طلع للطارمة وصار يلعب بالماي",
+     "en": "My little brother went out to the porch and started playing in the water."
+    },
+    {
+     "ar": "أمي صاحت عليه ادخل راح تمرض",
+     "en": "My mother shouted at him: come in, you'll get sick!"
+    },
+    {
+     "ar": "الصبح الشمس طلعت والجو صار بارد وحلو",
+     "en": "In the morning the sun came out and the weather turned cool and nice."
+    },
+    {
+     "ar": "كل الناس فرحانين بالمطر",
+     "en": "Everyone is happy about the rain."
+    }
+   ]
+  },
+  {
+   "id": "x:story:at-the-market",
+   "genre": "story",
+   "title": "At the market",
+   "titleAr": "بالسوق",
+   "lines": [
+    {
+     "ar": "رحت ويا جدتي لسوق الشورجة",
+     "en": "I went with my grandmother to the Shorja market."
+    },
+    {
+     "ar": "السوق كان مزدحم وأصوات البياعين عالية",
+     "en": "The market was crowded and the sellers were loud."
+    },
+    {
+     "ar": "جدتي اشترت بهارات وجاي وتمر",
+     "en": "My grandmother bought spices, tea and dates."
+    },
+    {
+     "ar": "البياع قال هذا التمر من البصرة كلش طيب",
+     "en": "The seller said: these dates are from Basra, very tasty."
+    },
+    {
+     "ar": "جدتي ذاقت تمرة وضحكت وقالت صدق",
+     "en": "My grandmother tasted a date, laughed and said: it's true."
+    },
+    {
+     "ar": "رجعنا للبيت وإحنا شايلين أكياس ثقيلة",
+     "en": "We went home carrying heavy bags."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-exam",
+   "genre": "story",
+   "title": "The exam",
+   "titleAr": "الامتحان",
+   "lines": [
+    {
+     "ar": "باكر عندي امتحان رياضيات وآني خايف",
+     "en": "Tomorrow I have a maths exam and I'm scared."
+    },
+    {
+     "ar": "قعدت أدرس من العصر لحد نص الليل",
+     "en": "I studied from the afternoon until midnight."
+    },
+    {
+     "ar": "أختي الكبيرة ساعدتني بالأسئلة الصعبة",
+     "en": "My older sister helped me with the hard questions."
+    },
+    {
+     "ar": "الصبح دخلت للقاعة وقلبي يدق",
+     "en": "In the morning I walked into the hall with my heart pounding."
+    },
+    {
+     "ar": "الأسئلة طلعت أسهل مما توقعت",
+     "en": "The questions turned out easier than I expected."
+    },
+    {
+     "ar": "طلعت من القاعة وآني مبتسم",
+     "en": "I came out of the hall smiling."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-cat-on-the-roof",
+   "genre": "story",
+   "title": "The cat on the roof",
+   "titleAr": "البزونة على السطح",
+   "lines": [
+    {
+     "ar": "عندنا بزونة اسمها لولو",
+     "en": "We have a cat called Lulu."
+    },
+    {
+     "ar": "البارحة صعدت للسطح وما قدرت تنزل",
+     "en": "Yesterday she climbed onto the roof and couldn't get down."
+    },
+    {
+     "ar": "صارت تصيح طول الليل",
+     "en": "She cried all night."
+    },
+    {
+     "ar": "أبوي جاب الدرج وصعد وراها",
+     "en": "My father brought the ladder and climbed up after her."
+    },
+    {
+     "ar": "لولو خافت وركضت لزاوية السطح",
+     "en": "Lulu got scared and ran to the corner of the roof."
+    },
+    {
+     "ar": "بالأخير أبوي لزمها ونزلها وهي هسه نايمة بالغرفة",
+     "en": "In the end my father caught her and brought her down, and now she's asleep in the room."
+    }
+   ]
+  },
+  {
+   "id": "x:story:eid-morning",
+   "genre": "story",
+   "title": "Eid morning",
+   "titleAr": "صباح العيد",
+   "lines": [
+    {
+     "ar": "صباح العيد كل العائلة لبست ملابس جديدة",
+     "en": "On Eid morning the whole family put on new clothes."
+    },
+    {
+     "ar": "رحنا لبيت جدي وسلمنا عليه",
+     "en": "We went to my grandfather's house and greeted him."
+    },
+    {
+     "ar": "جدي انطانا عيدية وكليجة",
+     "en": "My grandfather gave us Eid money and kleicha."
+    },
+    {
+     "ar": "الصغار طلعوا للشارع يلعبون بالمراجيح",
+     "en": "The children went out to the street to play on the swings."
+    },
+    {
+     "ar": "بالعصر خالتي زارتنا وجابت حلويات",
+     "en": "In the afternoon my aunt visited us and brought sweets."
+    },
+    {
+     "ar": "هذا أحلى يوم بالسنة",
+     "en": "This is the best day of the year."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-broken-down-car",
+   "genre": "story",
+   "title": "The broken-down car",
+   "titleAr": "السيارة العاطلة",
+   "lines": [
+    {
+     "ar": "سيارة عمي عطلت بنص الطريق",
+     "en": "My uncle's car broke down in the middle of the road."
+    },
+    {
+     "ar": "الحر كان شديد والماي خلص",
+     "en": "The heat was fierce and the water ran out."
+    },
+    {
+     "ar": "وقف شاب وسأل تحتاجون مساعدة",
+     "en": "A young man stopped and asked: do you need help?"
+    },
+    {
+     "ar": "فتح البونيت وشاف إن الماطور حار هواية",
+     "en": "He opened the bonnet and saw the engine was very hot."
+    },
+    {
+     "ar": "انطانا ماي بارد وانتظر ويانا حتى برد الماطور",
+     "en": "He gave us cold water and waited with us until the engine cooled down."
+    },
+    {
+     "ar": "عمي شكره هواية وقال الدنيا بعدها بخير",
+     "en": "My uncle thanked him a lot and said: the world is still a good place."
+    }
+   ]
+  },
+  {
+   "id": "x:story:my-first-day-at-work",
+   "genre": "story",
+   "title": "My first day at work",
+   "titleAr": "أول يوم بالشغل",
+   "lines": [
+    {
+     "ar": "اليوم أول يوم إلي بالشغل",
+     "en": "Today is my first day at work."
+    },
+    {
+     "ar": "لبست قاط وطلعت من البيت بدري",
+     "en": "I put on a suit and left home early."
+    },
+    {
+     "ar": "المدير رحب بيه وعرفني على الموظفين",
+     "en": "The manager welcomed me and introduced me to the staff."
+    },
+    {
+     "ar": "الكل كانوا لطيفين وساعدوني",
+     "en": "Everyone was kind and helped me."
+    },
+    {
+     "ar": "بالظهر أكلنا سوا تمن ومرق",
+     "en": "At noon we ate rice and stew together."
+    },
+    {
+     "ar": "رجعت للبيت تعبان بس فرحان",
+     "en": "I came home tired but happy."
+    }
+   ]
+  },
+  {
+   "id": "x:story:power-cut",
+   "genre": "story",
+   "title": "Power cut",
+   "titleAr": "الكهرباء انقطعت",
+   "lines": [
+    {
+     "ar": "بنص الليل الكهرباء انقطعت والبيت صار ظلمة",
+     "en": "In the middle of the night the power went out and the house went dark."
+    },
+    {
+     "ar": "أخوي شغل ضوء الموبايل",
+     "en": "My brother turned on his phone's light."
+    },
+    {
+     "ar": "أبوي نزل يشغل المولدة بس ما اشتغلت",
+     "en": "My father went down to start the generator, but it wouldn't start."
+    },
+    {
+     "ar": "الجو صار حار وما قدرنا ننام",
+     "en": "It got hot and we couldn't sleep."
+    },
+    {
+     "ar": "قعدنا بالسطح نحجي ونضحك",
+     "en": "We sat on the roof, talking and laughing."
+    },
+    {
+     "ar": "بعد ساعة رجعت الكهرباء وكلنا صفقنا",
+     "en": "An hour later the power came back and we all clapped."
+    }
+   ]
+  },
+  {
+   "id": "x:story:by-the-tigris",
+   "genre": "story",
+   "title": "By the Tigris",
+   "titleAr": "يم دجلة",
+   "lines": [
+    {
+     "ar": "بالعصر نحب نتمشى يم دجلة",
+     "en": "In the afternoon we like to walk by the Tigris."
+    },
+    {
+     "ar": "الهواء هناك أبرد من الشوارع",
+     "en": "The air there is cooler than in the streets."
+    },
+    {
+     "ar": "نشوف الصيادين بالزوارق الصغيرة",
+     "en": "We watch the fishermen in their small boats."
+    },
+    {
+     "ar": "بالمطعم يسوون سمك مسقوف على النار",
+     "en": "At the restaurant they make masgouf fish over the fire."
+    },
+    {
+     "ar": "ريحة السمك تخلي الواحد يجوع",
+     "en": "The smell of the fish makes you hungry."
+    },
+    {
+     "ar": "نرجع للبيت ويا الظلام",
+     "en": "We go home as it gets dark."
+    }
+   ]
+  },
+  {
+   "id": "x:story:grandma-s-story",
+   "genre": "story",
+   "title": "Grandma's story",
+   "titleAr": "حكاية جدتي",
+   "lines": [
+    {
+     "ar": "كل ليلة جدتي تحكيلنا حكاية قبل النوم",
+     "en": "Every night my grandmother tells us a story before bed."
+    },
+    {
+     "ar": "أحسن حكاية عندي هي حكاية السعلوة",
+     "en": "My favourite is the story of the Si'luwa."
+    },
+    {
+     "ar": "تقول السعلوة تسكن بالنهر وتطلع بالليل",
+     "en": "She says the Si'luwa lives in the river and comes out at night."
+    },
+    {
+     "ar": "أخوي الصغير يخاف ويتغطى بالبطانية",
+     "en": "My little brother gets scared and hides under the blanket."
+    },
+    {
+     "ar": "جدتي تضحك وتقول هاي بس حكاية نام",
+     "en": "Grandma laughs and says: it's only a story, go to sleep."
+    },
+    {
+     "ar": "وإحنا نغفى على صوتها",
+     "en": "And we drift off to the sound of her voice."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-taxi",
+   "genre": "story",
+   "title": "The taxi",
+   "titleAr": "التكسي",
+   "lines": [
+    {
+     "ar": "وقفت تكسي ورحت للكرادة",
+     "en": "I stopped a taxi and went to Karrada."
+    },
+    {
+     "ar": "السائق كان يسمع أغاني قديمة",
+     "en": "The driver was listening to old songs."
+    },
+    {
+     "ar": "سألني منين أنت قلتله من الأعظمية",
+     "en": "He asked me where I'm from, and I told him Adhamiya."
+    },
+    {
+     "ar": "ظل يحجيلي عن بغداد أيام زمان",
+     "en": "He kept telling me about Baghdad in the old days."
+    },
+    {
+     "ar": "من وصلنا ما رضى ياخذ فلوس زايدة",
+     "en": "When we arrived he wouldn't take any extra money."
+    },
+    {
+     "ar": "نزلت وآني أفكر بكلامه",
+     "en": "I got out still thinking about what he said."
+    }
+   ]
+  },
+  {
+   "id": "x:story:the-match",
+   "genre": "story",
+   "title": "The match",
+   "titleAr": "المباراة",
+   "lines": [
+    {
+     "ar": "اليوم منتخبنا يلعب مباراة مهمة",
+     "en": "Today our national team is playing an important match."
+    },
+    {
+     "ar": "تجمعنا كلنا بالقهوة نتفرج",
+     "en": "We all gathered at the café to watch."
+    },
+    {
+     "ar": "بالدقيقة الأخيرة لاعبنا ضرب الكرة",
+     "en": "In the last minute our player kicked the ball."
+    },
+    {
+     "ar": "الكرة دخلت الهدف والقهوة انقلبت",
+     "en": "The ball went into the goal and the café went wild."
+    },
+    {
+     "ar": "الناس طلعت للشوارع تهوس وتزمر",
+     "en": "People poured into the streets chanting and honking."
+    },
+    {
+     "ar": "ما نمنا لحد الصبح من الفرحة",
+     "en": "We didn't sleep until morning, we were so happy."
+    }
+   ]
+  },
+  {
+   "id": "x:story:making-kleicha",
+   "genre": "story",
+   "title": "Making kleicha",
+   "titleAr": "الكليجة",
+   "lines": [
+    {
+     "ar": "قبل العيد بيومين بيتنا ريحته كليجة",
+     "en": "Two days before Eid our house smells of kleicha."
+    },
+    {
+     "ar": "أمي تعجن العجين وتحط بيه هيل",
+     "en": "My mother kneads the dough and adds cardamom."
+    },
+    {
+     "ar": "آني وأختي نحشي التمر والجوز",
+     "en": "My sister and I fill them with dates and walnuts."
+    },
+    {
+     "ar": "نرصها بالصينية ونطبعها بالقالب",
+     "en": "We line them up on the tray and stamp them with the mould."
+    },
+    {
+     "ar": "أبوي ياخذ الصواني للفرن",
+     "en": "My father takes the trays to the bakery."
+    },
+    {
+     "ar": "ريحة الكليجة الحارة تملي البيت",
+     "en": "The smell of hot kleicha fills the house."
+    }
+   ]
+  },
+  {
+   "id": "x:chat:running-late",
+   "genre": "chat",
+   "title": "Running late",
+   "titleAr": "راح أتأخر",
+   "lines": [
+    {
+     "ar": "شلونك وين صرت",
+     "en": "How are you, where are you now?",
+     "who": "زيد"
+    },
+    {
+     "ar": "آني بالطريق بس الزحمة كلش قوية",
+     "en": "I'm on my way, but the traffic is really heavy.",
+     "who": "علي"
+    },
+    {
+     "ar": "المحاضرة تبلش بعد ربع ساعة",
+     "en": "The lecture starts in a quarter of an hour.",
+     "who": "زيد"
+    },
+    {
+     "ar": "أعرف السيطرة واقفة والسيارات ما تتحرك",
+     "en": "I know, the checkpoint is stuck and the cars aren't moving.",
+     "who": "علي"
+    },
+    {
+     "ar": "زين أحجزلك مكان يمي",
+     "en": "OK, I'll save you a seat next to me.",
+     "who": "زيد"
+    },
+    {
+     "ar": "تسلم إذا الأستاذ سأل عني قله جاي",
+     "en": "Thanks. If the professor asks about me, tell him I'm coming.",
+     "who": "علي"
+    },
+    {
+     "ar": "لا تخاف بس لا تتأخر هواية",
+     "en": "Don't worry, just don't be too late.",
+     "who": "زيد"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:lunch-at-home",
+   "genre": "chat",
+   "title": "Lunch at home",
+   "titleAr": "الغداء",
+   "lines": [
+    {
+     "ar": "حبيبي شوكت تجي للبيت",
+     "en": "Dear, when are you coming home?",
+     "who": "أم حسن"
+    },
+    {
+     "ar": "بعد ساعة إن شاء الله ليش",
+     "en": "In an hour, God willing. Why?",
+     "who": "حسن"
+    },
+    {
+     "ar": "سويت دولمة لا تاكل برة",
+     "en": "I made dolma, don't eat out.",
+     "who": "أم حسن"
+    },
+    {
+     "ar": "الله زين ما أكلت شيء من الصبح",
+     "en": "Wow! Good thing I haven't eaten anything since morning.",
+     "who": "حسن"
+    },
+    {
+     "ar": "جيب وياك خبز من الفرن اللي بالشارع",
+     "en": "Bring some bread from the bakery on our street.",
+     "who": "أم حسن"
+    },
+    {
+     "ar": "تأمرين تريدين شيء ثاني",
+     "en": "Of course. Do you want anything else?",
+     "who": "حسن"
+    },
+    {
+     "ar": "لبن وخضرة إذا لقيت",
+     "en": "Yogurt and herbs, if you find them.",
+     "who": "أم حسن"
+    },
+    {
+     "ar": "صار بالطريق أمر على السوق",
+     "en": "OK, I'll stop at the market on the way.",
+     "who": "حسن"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:the-lost-phone",
+   "genre": "chat",
+   "title": "The lost phone",
+   "titleAr": "الموبايل الضايع",
+   "lines": [
+    {
+     "ar": "نور شفتي موبايلي",
+     "en": "Noor, have you seen my phone?",
+     "who": "سارة"
+    },
+    {
+     "ar": "لا والله وين آخر مرة كان وياك",
+     "en": "No, really. Where did you last have it?",
+     "who": "نور"
+    },
+    {
+     "ar": "بالكافتيريا كنت قاعدة أشرب جاي",
+     "en": "At the cafeteria, I was sitting drinking tea.",
+     "who": "سارة"
+    },
+    {
+     "ar": "روحي اسألي العامل يمكن لقاه",
+     "en": "Go and ask the worker, maybe he found it.",
+     "who": "نور"
+    },
+    {
+     "ar": "سألته قال ماكو شيء",
+     "en": "I asked him, he said there's nothing.",
+     "who": "سارة"
+    },
+    {
+     "ar": "اصبري هسه أتصل بيه من موبايلي",
+     "en": "Wait, I'll call it now from my phone.",
+     "who": "نور"
+    },
+    {
+     "ar": "يرن صوته جاي من جنطتي",
+     "en": "It's ringing! The sound is coming from my bag.",
+     "who": "سارة"
+    },
+    {
+     "ar": "كل يوم نفس القصة يا سارة",
+     "en": "Same story every day, Sara.",
+     "who": "نور"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:studying-together",
+   "genre": "chat",
+   "title": "Studying together",
+   "titleAr": "دراسة جماعية",
+   "lines": [
+    {
+     "ar": "بنات نتجمع باكر نذاكر للامتحان",
+     "en": "Girls, shall we meet tomorrow to study for the exam?",
+     "who": "مريم"
+    },
+    {
+     "ar": "أكيد وين",
+     "en": "Sure, where?",
+     "who": "رنا"
+    },
+    {
+     "ar": "بالمكتبة المركزية الساعة عشرة",
+     "en": "At the central library at ten.",
+     "who": "مريم"
+    },
+    {
+     "ar": "آني أتأخر شوية عندي محاضرة لحد الظهر",
+     "en": "I'll be a bit late, I have a lecture until noon.",
+     "who": "زينب"
+    },
+    {
+     "ar": "ماكو مشكلة نبدي بالفصل الأول",
+     "en": "No problem, we'll start with the first chapter.",
+     "who": "رنا"
+    },
+    {
+     "ar": "لا تنسون الملخصات ضروري",
+     "en": "Don't forget the summaries, it's important.",
+     "who": "مريم"
+    },
+    {
+     "ar": "ماشي وآني أجيب جكليت للكل",
+     "en": "OK, and I'll bring chocolate for everyone.",
+     "who": "زينب"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:pick-up-at-the-airport",
+   "genre": "chat",
+   "title": "Pick-up at the airport",
+   "titleAr": "من المطار",
+   "lines": [
+    {
+     "ar": "وصلت الطيارة نزلت هسه",
+     "en": "I've arrived, the plane just landed.",
+     "who": "سامر"
+    },
+    {
+     "ar": "الحمد لله على السلامة آني بالكراج",
+     "en": "Thank God you're safe! I'm in the car park.",
+     "who": "عمار"
+    },
+    {
+     "ar": "طلعت من الجوازات وين أجيك",
+     "en": "I'm through passport control. Where do I find you?",
+     "who": "سامر"
+    },
+    {
+     "ar": "اطلع من الباب الثاني أنتظرك يم الأعمدة",
+     "en": "Come out of the second door, I'm waiting by the pillars.",
+     "who": "عمار"
+    },
+    {
+     "ar": "شفتك لابس قميص أزرق",
+     "en": "I see you! Are you wearing a blue shirt?",
+     "who": "سامر"
+    },
+    {
+     "ar": "إي تعال بسرعة قبل ما الشرطي يطلعني",
+     "en": "Yes, come quickly before the policeman moves me on.",
+     "who": "عمار"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:football-tonight",
+   "genre": "chat",
+   "title": "Football tonight",
+   "titleAr": "كرة الليلة",
+   "lines": [
+    {
+     "ar": "الليلة اكو مباراة تجي نتفرج",
+     "en": "There's a match tonight. Coming to watch?",
+     "who": "مصطفى"
+    },
+    {
+     "ar": "وين بالقهوة لو بالبيت",
+     "en": "Where, at the café or at home?",
+     "who": "حيدر"
+    },
+    {
+     "ar": "بقهوة أبو سعد الشاشة كبيرة",
+     "en": "At Abu Saad's café, the screen is big.",
+     "who": "مصطفى"
+    },
+    {
+     "ar": "زين بس أخلص الواجب وأجي",
+     "en": "OK, I'll just finish my homework and come.",
+     "who": "حيدر"
+    },
+    {
+     "ar": "خلي نروح بدري حتى نلقى مكان",
+     "en": "Let's go early so we get a seat.",
+     "who": "مصطفى"
+    },
+    {
+     "ar": "ماشي أمر عليك الساعة ثمانية",
+     "en": "OK, I'll pick you up at eight.",
+     "who": "حيدر"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:the-shopping",
+   "genre": "chat",
+   "title": "The shopping",
+   "titleAr": "الأغراض",
+   "lines": [
+    {
+     "ar": "كريم من ترجع جيب وياك أغراض",
+     "en": "Karim, when you come back, bring some groceries.",
+     "who": "هدى"
+    },
+    {
+     "ar": "شنو تريدين",
+     "en": "What do you want?",
+     "who": "كريم"
+    },
+    {
+     "ar": "طماطة وبصل وبيض ودجاجة",
+     "en": "Tomatoes, onions, eggs and a chicken.",
+     "who": "هدى"
+    },
+    {
+     "ar": "وقنينة زيت وكيس رز",
+     "en": "And a bottle of oil and a bag of rice.",
+     "who": "هدى"
+    },
+    {
+     "ar": "صار اكو شيء ثاني",
+     "en": "OK. Anything else?",
+     "who": "كريم"
+    },
+    {
+     "ar": "لا بس لا تنسى الخبز مثل المرة الماضية",
+     "en": "No, just don't forget the bread like last time.",
+     "who": "هدى"
+    },
+    {
+     "ar": "هالمرة ما أنسى وعد",
+     "en": "This time I won't forget, I promise.",
+     "who": "كريم"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:the-neighbourhood-generator",
+   "genre": "chat",
+   "title": "The neighbourhood generator",
+   "titleAr": "مولدة المحلة",
+   "lines": [
+    {
+     "ar": "يا جيران المولدة عطلانة من الصبح",
+     "en": "Neighbours, the generator has been broken since morning.",
+     "who": "أبو أحمد"
+    },
+    {
+     "ar": "إي والله والثلاجة ذابت كلها",
+     "en": "Yes, really, and everything in the fridge has melted.",
+     "who": "أم زينب"
+    },
+    {
+     "ar": "كلمت صاحب المولدة قال يصلحها العصر",
+     "en": "I spoke to the generator owner, he said he'll fix it this afternoon.",
+     "who": "أبو أحمد"
+    },
+    {
+     "ar": "إن شاء الله الحر ما ينطاق",
+     "en": "I hope so, the heat is unbearable.",
+     "who": "أم زينب"
+    },
+    {
+     "ar": "منو عنده ثلج زايد أطفالي عطشانين",
+     "en": "Who has spare ice? My children are thirsty.",
+     "who": "أبو أحمد"
+    },
+    {
+     "ar": "تعال خذ من عدنا عندي ثلج بالمجمدة",
+     "en": "Come and take some from us, I have ice in the freezer.",
+     "who": "أم زينب"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:the-doctor-s-visit",
+   "genre": "chat",
+   "title": "The doctor's visit",
+   "titleAr": "موعد الطبيب",
+   "lines": [
+    {
+     "ar": "ماما الدكتور قال لازم أسوي تحليل",
+     "en": "Mum, the doctor said I need a blood test.",
+     "who": "لينا"
+    },
+    {
+     "ar": "خير شنو قال بالضبط",
+     "en": "Is everything OK? What exactly did he say?",
+     "who": "أم لينا"
+    },
+    {
+     "ar": "قال يمكن عندي فقر دم مو شيء خطير",
+     "en": "He said I might have anaemia, nothing serious.",
+     "who": "لينا"
+    },
+    {
+     "ar": "الحمد لله المختبر يم الصيدلية",
+     "en": "Thank God. The lab is next to the pharmacy.",
+     "who": "أم لينا"
+    },
+    {
+     "ar": "إي النتيجة تطلع بعد ساعتين",
+     "en": "Yes, the result comes out in two hours.",
+     "who": "لينا"
+    },
+    {
+     "ar": "انتظري هناك أجيك هسه",
+     "en": "Wait there, I'm coming now.",
+     "who": "أم لينا"
+    }
+   ]
+  },
+  {
+   "id": "x:chat:birthday-surprise",
+   "genre": "chat",
+   "title": "Birthday surprise",
+   "titleAr": "مفاجأة عيد الميلاد",
+   "lines": [
+    {
+     "ar": "باكر عيد ميلاد زهراء شنو نسويلها",
+     "en": "Tomorrow is Zahraa's birthday. What shall we do for her?",
+     "who": "علي"
+    },
+    {
+     "ar": "نسويلها مفاجأة بالبيت",
+     "en": "Let's give her a surprise at home.",
+     "who": "ياسر"
+    },
+    {
+     "ar": "فكرة حلوة آني أجيب الكيك",
+     "en": "Nice idea, I'll bring the cake.",
+     "who": "علي"
+    },
+    {
+     "ar": "وآني أزين الغرفة بالبالونات",
+     "en": "And I'll decorate the room with balloons.",
+     "who": "ياسر"
+    },
+    {
+     "ar": "لا تقول لأحد خليها سر",
+     "en": "Don't tell anyone, keep it a secret.",
+     "who": "علي"
+    },
+    {
+     "ar": "لا تخاف ما أحجي لأحد",
+     "en": "Don't worry, I won't tell anyone.",
+     "who": "ياسر"
+    }
+   ]
+  },
+  {
+   "id": "x:menu:breakfast-place",
+   "genre": "menu",
+   "title": "Breakfast place",
+   "titleAr": "مطعم الفطور",
+   "lines": [
+    {
+     "ar": "مطعم الصباح للفطور",
+     "en": "Al-Sabah breakfast restaurant"
+    },
+    {
+     "ar": "كاهي وقيمر",
+     "en": "Kahi pastry with cream",
+     "price": "3000"
+    },
+    {
+     "ar": "باقلاء بالدهن",
+     "en": "Broad beans with ghee",
+     "price": "2500"
+    },
+    {
+     "ar": "بيض ويا طماطة",
+     "en": "Eggs with tomato",
+     "price": "2000"
+    },
+    {
+     "ar": "عسل وقيمر",
+     "en": "Honey and cream",
+     "price": "3500"
+    },
+    {
+     "ar": "خبز حار",
+     "en": "Hot bread",
+     "price": "250"
+    },
+    {
+     "ar": "استكان جاي",
+     "en": "Glass of tea",
+     "price": "500"
+    }
+   ]
+  },
+  {
+   "id": "x:menu:kebab-restaurant",
+   "genre": "menu",
+   "title": "Kebab restaurant",
+   "titleAr": "مطعم الكباب",
+   "lines": [
+    {
+     "ar": "مطعم كباب الرصافة",
+     "en": "Al-Rusafa kebab restaurant"
+    },
+    {
+     "ar": "كباب لحم",
+     "en": "Meat kebab",
+     "price": "8000"
+    },
+    {
+     "ar": "تكة دجاج",
+     "en": "Chicken tikka",
+     "price": "7000"
+    },
+    {
+     "ar": "معلاق مشوي",
+     "en": "Grilled liver",
+     "price": "6000"
+    },
+    {
+     "ar": "سلطة خضراء",
+     "en": "Green salad",
+     "price": "1500"
+    },
+    {
+     "ar": "لبن عيران",
+     "en": "Ayran yogurt drink",
+     "price": "1000"
+    },
+    {
+     "ar": "ماي بارد",
+     "en": "Cold water",
+     "price": "500"
+    }
+   ]
+  },
+  {
+   "id": "x:menu:caf-drinks",
+   "genre": "menu",
+   "title": "Café drinks",
+   "titleAr": "قائمة المقهى",
+   "lines": [
+    {
+     "ar": "مقهى الكرخ",
+     "en": "Al-Karkh café"
+    },
+    {
+     "ar": "جاي سنكين",
+     "en": "Strong tea",
+     "price": "500"
+    },
+    {
+     "ar": "نومي بصرة",
+     "en": "Dried lime tea",
+     "price": "750"
+    },
+    {
+     "ar": "قهوة عربية",
+     "en": "Arabic coffee",
+     "price": "1000"
+    },
+    {
+     "ar": "عصير برتقال",
+     "en": "Orange juice",
+     "price": "2000"
+    },
+    {
+     "ar": "دارسين",
+     "en": "Cinnamon drink",
+     "price": "750"
+    },
+    {
+     "ar": "شربت زبيب",
+     "en": "Raisin drink",
+     "price": "1500"
+    }
+   ]
+  },
+  {
+   "id": "x:menu:fish-restaurant",
+   "genre": "menu",
+   "title": "Fish restaurant",
+   "titleAr": "مطعم السمك",
+   "lines": [
+    {
+     "ar": "مطعم أبو نؤاس للسمك",
+     "en": "Abu Nuwas fish restaurant"
+    },
+    {
+     "ar": "سمك مسقوف كيلو",
+     "en": "Masgouf fish, per kilo",
+     "price": "25000"
+    },
+    {
+     "ar": "سمك مقلي",
+     "en": "Fried fish",
+     "price": "12000"
+    },
+    {
+     "ar": "تمن عنبر",
+     "en": "Amber rice",
+     "price": "2000"
+    },
+    {
+     "ar": "عنبة وخبز",
+     "en": "Amba and bread",
+     "price": "1000"
+    },
+    {
+     "ar": "طرشي",
+     "en": "Pickles",
+     "price": "1000"
+    },
+    {
+     "ar": "بصل وطماطة مشوية",
+     "en": "Grilled onion and tomato",
+     "price": "1500"
+    }
+   ]
+  },
+  {
+   "id": "x:menu:sweet-shop",
+   "genre": "menu",
+   "title": "Sweet shop",
+   "titleAr": "محل الحلويات",
+   "lines": [
+    {
+     "ar": "حلويات بغداد",
+     "en": "Baghdad sweets"
+    },
+    {
+     "ar": "زلابية كيلو",
+     "en": "Zalabia, per kilo",
+     "price": "3000"
+    },
+    {
+     "ar": "بقلاوة كيلو",
+     "en": "Baklava, per kilo",
+     "price": "15000"
+    },
+    {
+     "ar": "من السماء كيلو",
+     "en": "Man al-sama, per kilo",
+     "price": "10000"
+    },
+    {
+     "ar": "كليجة بالتمر",
+     "en": "Date kleicha",
+     "price": "8000"
+    },
+    {
+     "ar": "داطلي",
+     "en": "Datli syrup cake",
+     "price": "6000"
+    },
+    {
+     "ar": "حلاوة جزر",
+     "en": "Carrot halwa",
+     "price": "7000"
+    }
+   ]
+  },
+  {
+   "id": "x:sign:street-signs",
+   "genre": "sign",
+   "title": "Street signs",
+   "titleAr": "لافتات الشارع",
+   "lines": [
+    {
+     "ar": "ممنوع الوقوف",
+     "en": "No parking"
+    },
+    {
+     "ar": "طريق مغلق للصيانة",
+     "en": "Road closed for maintenance"
+    },
+    {
+     "ar": "تمهل مدرسة",
+     "en": "Slow down, school"
+    },
+    {
+     "ar": "ممنوع التدخين",
+     "en": "No smoking"
+    },
+    {
+     "ar": "مخرج طوارئ",
+     "en": "Emergency exit"
+    }
+   ]
+  },
+  {
+   "id": "x:sign:notes-on-shop-doors",
+   "genre": "sign",
+   "title": "Notes on shop doors",
+   "titleAr": "ملاحظات المحلات",
+   "lines": [
+    {
+     "ar": "المحل مسدود يوم الجمعة",
+     "en": "The shop is closed on Fridays."
+    },
+    {
+     "ar": "نرجع بعد صلاة الظهر",
+     "en": "Back after the noon prayer."
+    },
+    {
+     "ar": "الدين ممنوع والعتب مرفوع",
+     "en": "No credit, so no hard feelings."
+    },
+    {
+     "ar": "اكو عدنا كارتات تعبئة",
+     "en": "We sell phone top-up cards."
+    },
+    {
+     "ar": "لا توقف سيارتك يم الباب",
+     "en": "Don't park your car by the door."
+    }
+   ]
+  },
+  {
+   "id": "x:sign:at-the-university",
+   "genre": "sign",
+   "title": "At the university",
+   "titleAr": "بالجامعة",
+   "lines": [
+    {
+     "ar": "قاعة الامتحانات",
+     "en": "Examination hall"
+    },
+    {
+     "ar": "يرجى إطفاء الهواتف",
+     "en": "Please switch off your phones"
+    },
+    {
+     "ar": "المكتبة المركزية",
+     "en": "Central library"
+    },
+    {
+     "ar": "مكتب شؤون الطلبة",
+     "en": "Student affairs office"
+    },
+    {
+     "ar": "الدخول بالهوية الجامعية فقط",
+     "en": "Entry with a university ID only"
+    }
+   ]
+  },
+  {
+   "id": "x:sign:at-the-hospital",
+   "genre": "sign",
+   "title": "At the hospital",
+   "titleAr": "بالمستشفى",
+   "lines": [
+    {
+     "ar": "قسم الطوارئ",
+     "en": "Emergency department"
+    },
+    {
+     "ar": "الصيدلية",
+     "en": "Pharmacy"
+    },
+    {
+     "ar": "يرجى الحفاظ على الهدوء",
+     "en": "Please keep quiet"
+    },
+    {
+     "ar": "مواعيد الزيارة من الرابعة إلى السادسة",
+     "en": "Visiting hours from four to six"
+    },
+    {
+     "ar": "غرفة الانتظار",
+     "en": "Waiting room"
+    }
+   ]
+  },
+  {
+   "id": "x:sign:around-the-neighbourhood",
+   "genre": "sign",
+   "title": "Around the neighbourhood",
+   "titleAr": "بالمحلة",
+   "lines": [
+    {
+     "ar": "بيت للبيع",
+     "en": "House for sale"
+    },
+    {
+     "ar": "احذر كلب",
+     "en": "Beware of the dog"
+    },
+    {
+     "ar": "الرجاء عدم رمي النفايات",
+     "en": "Please do not drop litter"
+    },
+    {
+     "ar": "محل خياطة رجالية",
+     "en": "Men's tailor"
+    },
+    {
+     "ar": "مولدة الحي الاشتراك بالأمبير",
+     "en": "Neighbourhood generator, subscription by the amp"
+    }
+   ]
+  },
+  {
+   "id": "x:news:heatwave",
+   "genre": "news",
+   "title": "Heatwave",
+   "titleAr": "موجة حر",
+   "lines": [
+    {
+     "ar": "موجة حر جديدة تضرب بغداد",
+     "en": "A new heatwave hits Baghdad"
+    },
+    {
+     "ar": "توقعت هيئة الأنواء الجوية ارتفاع درجات الحرارة هذا الأسبوع",
+     "en": "The weather service forecasts rising temperatures this week."
+    },
+    {
+     "ar": "وقد تصل الحرارة إلى خمسين درجة في بعض المحافظات",
+     "en": "Temperatures may reach fifty degrees in some provinces."
+    },
+    {
+     "ar": "ودعت الهيئة المواطنين إلى شرب الماء وتجنب الشمس في الظهيرة",
+     "en": "The service urged people to drink water and avoid the midday sun."
+    },
+    {
+     "ar": "كما قررت بعض الدوائر تقليل ساعات الدوام",
+     "en": "Some offices have also decided to shorten working hours."
+    }
+   ]
+  },
+  {
+   "id": "x:news:a-new-library",
+   "genre": "news",
+   "title": "A new library",
+   "titleAr": "مكتبة جديدة",
+   "lines": [
+    {
+     "ar": "افتتاح مكتبة عامة جديدة في شارع المتنبي",
+     "en": "A new public library opens on al-Mutanabbi Street"
+    },
+    {
+     "ar": "افتتحت يوم أمس مكتبة عامة جديدة في قلب بغداد",
+     "en": "A new public library opened yesterday in the heart of Baghdad."
+    },
+    {
+     "ar": "وتضم المكتبة أكثر من عشرة آلاف كتاب",
+     "en": "The library holds more than ten thousand books."
+    },
+    {
+     "ar": "وخصصت المكتبة قاعة للأطفال وقاعة للقراءة الهادئة",
+     "en": "It has a children's room and a quiet reading room."
+    },
+    {
+     "ar": "وقال المسؤولون إن الدخول مجاني لجميع الزوار",
+     "en": "Officials said entry is free for all visitors."
+    }
+   ]
+  },
+  {
+   "id": "x:news:a-big-win",
+   "genre": "news",
+   "title": "A big win",
+   "titleAr": "فوز كبير",
+   "lines": [
+    {
+     "ar": "فوز فريق العاصمة في مباراة مثيرة",
+     "en": "The capital's team wins an exciting match"
+    },
+    {
+     "ar": "فاز فريق العاصمة مساء أمس بثلاثة أهداف مقابل هدف واحد",
+     "en": "The capital's team won last night, three goals to one."
+    },
+    {
+     "ar": "وسجل اللاعبون الأهداف في الشوط الثاني",
+     "en": "The players scored the goals in the second half."
+    },
+    {
+     "ar": "واحتفل المشجعون في الشوارع حتى ساعة متأخرة",
+     "en": "Fans celebrated in the streets until late."
+    },
+    {
+     "ar": "وسيلعب الفريق مباراته القادمة يوم الجمعة",
+     "en": "The team plays its next match on Friday."
+    }
+   ]
+  },
+  {
+   "id": "x:news:traffic-jams",
+   "genre": "news",
+   "title": "Traffic jams",
+   "titleAr": "زحام المرور",
+   "lines": [
+    {
+     "ar": "زحام شديد بسبب أعمال الصيانة",
+     "en": "Heavy traffic because of roadworks"
+    },
+    {
+     "ar": "شهدت طرق العاصمة صباح اليوم زحاما شديدا",
+     "en": "The capital's roads were heavily congested this morning."
+    },
+    {
+     "ar": "وذلك بسبب أعمال صيانة على أحد الجسور",
+     "en": "This was because of maintenance work on one of the bridges."
+    },
+    {
+     "ar": "ونصحت مديرية المرور السائقين باستخدام طرق بديلة",
+     "en": "The traffic directorate advised drivers to use other routes."
+    },
+    {
+     "ar": "ومن المتوقع أن تنتهي الأعمال خلال أسبوعين",
+     "en": "The work is expected to finish within two weeks."
+    }
+   ]
+  },
+  {
+   "id": "x:news:spring-festival",
+   "genre": "news",
+   "title": "Spring festival",
+   "titleAr": "مهرجان الربيع",
+   "lines": [
+    {
+     "ar": "انطلاق مهرجان الربيع بمشاركة واسعة",
+     "en": "The spring festival opens with a big turnout"
+    },
+    {
+     "ar": "انطلق اليوم مهرجان الربيع بمشاركة واسعة من العائلات",
+     "en": "The spring festival opened today, with many families taking part."
+    },
+    {
+     "ar": "وتضمن المهرجان عروضا للزهور ومسيرة للأطفال",
+     "en": "The festival included flower displays and a children's parade."
+    },
+    {
+     "ar": "كما شاركت فرق موسيقية من محافظات مختلفة",
+     "en": "Music bands from different provinces also took part."
+    },
+    {
+     "ar": "ويستمر المهرجان ثلاثة أيام",
+     "en": "The festival lasts three days."
+    }
+   ]
+  },
+  {
+   "id": "x:news:heavy-rain",
+   "genre": "news",
+   "title": "Heavy rain",
+   "titleAr": "أمطار غزيرة",
+   "lines": [
+    {
+     "ar": "أمطار غزيرة على بغداد",
+     "en": "Heavy rain over Baghdad"
+    },
+    {
+     "ar": "هطلت أمطار غزيرة على بغداد ليلة أمس",
+     "en": "Heavy rain fell on Baghdad last night."
+    },
+    {
+     "ar": "وأدت الأمطار إلى تجمع المياه في عدد من الشوارع",
+     "en": "The rain left water standing in several streets."
+    },
+    {
+     "ar": "وعملت فرق البلدية طوال الليل على سحب المياه",
+     "en": "Municipal teams worked all night pumping out the water."
+    },
+    {
+     "ar": "وأعلنت وزارة التربية تعطيل الدوام في المدارس اليوم",
+     "en": "The education ministry closed schools for the day."
+    }
+   ]
+  }
+ ]
+}
